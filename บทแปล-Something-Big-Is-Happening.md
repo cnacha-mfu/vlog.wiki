@@ -2,7 +2,12 @@ Source: https://shumer.dev/something-big-is-happening
 Feb 9, 2026
 # AI กำลังจะเปลี่ยนทุกอย่าง — และคุณควรรู้ตั้งแต่ตอนนี้
 
+<p align="center">
+  <img src="https://github.com/cnacha-mfu/vlog/blob/main/ai-wave.png?raw=true" alt="AI Wave" width="480">
+</p>
+
 ---
+
 # ย้อนกลับไปเมื่อเดือนกุมภาพันธ์ 2020
 
 ลองย้อนนึกไปถึงเดือนกุมภาพันธ์ปี 2020 ดูครับ
